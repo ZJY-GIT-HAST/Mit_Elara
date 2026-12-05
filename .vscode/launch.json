@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-MitDataApplication<Mit-FlowXulin>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.junyizhu.mitdata.MitDataApplication",
+            "projectName": "Mit-FlowXulin",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
